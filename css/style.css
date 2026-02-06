@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #FFFBEB;
+  color: #1a1a1a;
+}
+
+/* Top Button */
+.batch-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #ff5c5c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+/* Header/Navbar with Glassmorphic Effect */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 40px;
+
+  /* Glassmorphism */
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  /* Border and shadow */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+  /* Sticky positioning */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-logo {
+  height: 60px;
+  width: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  transition: transform 0.3s ease;
+}
+
+.header-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Vision */
+/* =======================
+   VISION (REFINED)
+======================= */
+.vision {
+  padding: 90px 20px 80px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.vision h1 {
+  margin-bottom: 40px;
+  font-size: 36px;
+  color: #1a202c;
+}
+
+/* Highlighted core belief */
+.vision-quote {
+  max-width: 820px;
+  margin: 0 auto 50px;
+  padding: 28px 32px;
+
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.7;
+
+  color: #2d3748;
+
+  background: linear-gradient(180deg,
+      rgba(59, 130, 246, 0.12),
+      rgba(59, 130, 246, 0.04));
+
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px rgba(59, 130, 246, 0.35);
+}
+
+/* Supporting explanation */
+.vision-text {
+  max-width: 880px;
+  margin: auto;
+  text-align: center;
+}
+
+.vision-text p {
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: #4a5568;
+  margin-bottom: 26px;
+}
+
+
+/* Journey */
+.journey {
+  padding: 80px 0;
+}
+
+.journey h2 {
+  text-align: center;
+  margin-bottom: 60px;
+  font-size: 32px;
+  color: #1a202c;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  width: 80%;
+  margin: auto;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 3px;
+  height: 100%;
+  background: #3b82f6;
+}
+
+.timeline-item {
+  width: 50%;
+  padding: 20px 40px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  width: 14px;
+  height: 14px;
+  background: #ff5c5c;
+  border-radius: 50%;
+}
+
+.timeline-item.left {
+  left: 0;
+  text-align: right;
+}
+
+.timeline-item.left::before {
+  right: -7px;
+}
+
+.timeline-item.right {
+  left: 50%;
+}
+
+.timeline-item.right::before {
+  left: -7px;
+}
+
+/* Timeline Card */
+.content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  color: #1a202c;
+  text-decoration: none;
+  display: block;
+  transition: 0.3s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+/* ID Section */
+.id-section {
+  padding: 80px 0 100px;
+  background: linear-gradient(180deg, #050914, #020617);
+}
+
+.id-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Wrapper */
+.id-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Arrows */
+.arrow {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  font-size: 28px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 5;
+}
+
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Scroll Container */
+.id-scroll {
+  position: relative;
+  z-index: 1;
+  overflow-x: scroll;
+  /* IMPORTANT */
+  overflow-y: hidden;
+  cursor: grab;
+  scrollbar-width: none;
+}
+
+.id-scroll.dragging {
+  cursor: grabbing;
+}
+
+.id-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Track */
+.id-track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+}
+
+/* ID Card */
+/* ID Card Container */
+.id-card {
+  min-width: 220px;
+  height: 300px;
+
+  background: transparent;
+  /* Changed from white to transparent */
+
+  border-radius: 20px;
+  border: none;
+  /* Removed outer white border */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 14px;
+  overflow: hidden;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* IMAGE INSIDE CARD */
+.id-card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  /* 🔑 KEY FIX */
+  object-position: center;
+
+  border-radius: 12px;
+  background: #0b1020;
+}
+
+
+.id-card:hover {
+  transform: scale(1.15) translateY(-8px);
+  box-shadow:
+    0 15px 35px rgba(0, 255, 255, 0.25),
+    0 0 25px rgba(59, 130, 246, 0.6);
+  z-index: 10;
+}
+
+.id-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Hover scroll zones */
+.hover-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  pointer-events: auto;
+  z-index: 3;
+}
+
+.hover-left {
+  left: 0;
+}
+
+.hover-right {
+  right: 0;
+}
+
+/* FLIP CARD CORE */
+.id-card {
+  min-width: 220px;
+  height: 320px;
+  perspective: 1200px;
+}
+
+.id-card input {
+  display: none;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.7s ease;
+  cursor: pointer;
+}
+
+/* Flip on click */
+.id-card input:checked+.card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Card faces */
+.card-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+
+  background: white;
+
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+/* BACK SIDE */
+.card-face.back {
+  transform: rotateY(180deg);
+}
+
+/* IMAGE */
+.card-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+  pointer-events: none;
+}
